@@ -1,0 +1,6 @@
+{
+  "name": "Kaar-e-Kamal Winter Drive Locator",
+  "description": "Find the nearest Kaar-e-Kamal ITU winter clothes collection point and open directions in Google Maps.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

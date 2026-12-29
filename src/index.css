@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-kek-black: #000000;
+  --color-kek-canvas: #04070b;
+  --color-kek-surface: #0b1119;
+  --color-kek-surface-hover: #101824;
+  --color-kek-border: rgba(148, 163, 184, 0.16);
+  --color-kek-border-strong: rgba(56, 152, 212, 0.38);
+  --color-kek-blue: #1a6fa6;
+  --color-kek-blue-hover: #217eb9;
+  --color-kek-blue-soft: #5db2e8;
+}
+
+@layer base {
+  html {
+    background-color: #000000;
+    color: #f1f5f9;
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-display);
+  }
+
+  button, a {
+    outline-color: #5db2e8;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
